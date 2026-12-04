@@ -32,7 +32,7 @@ El repositorio está organizado siguiendo las directrices técnicas de la compet
 ## 👥 Integrantes del Equipo
 
 * **[Llucarpa2002]** — [Rol: ej. Programación y Visión Artificial]
-* **** — [Rol: ej. Diseño Mecánico y CAD]
+* **Argos Cabrera Catena** — [Rol: ej. Diseño Mecánico y CAD]
 * **Iker Rodriguez Delgado** — [Rol: ej. Electrónica e Integración]
 * **Coach:** [Nombre del Entrenador]
 
