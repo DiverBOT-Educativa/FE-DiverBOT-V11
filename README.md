@@ -31,7 +31,7 @@ El repositorio está organizado siguiendo las directrices técnicas de la compet
 
 ## 👥 Integrantes del Equipo
 
-* **[Nombre Integrante 1]** — [Rol: ej. Programación y Visión Artificial]
+* **[Llucarpa2002]** — [Rol: ej. Programación y Visión Artificial]
 * **[Nombre Integrante 2]** — [Rol: ej. Diseño Mecánico y CAD]
 * **[Nombre Integrante 3]** — [Rol: ej. Electrónica e Integración]
 * **Coach:** [Nombre del Entrenador]
